@@ -29,7 +29,7 @@ ipython-genutils==0.2.0
 ipywidgets==7.5.1
 jedi==0.17.2
 Jinja2==2.11.2
-joblib==0.16.0
+joblib @ https://patch.socket.dev/patch/pypi/joblib/0.16.0/d77f2649-3254-4fd7-88c4-c5f347baf7d2/74749c64-9dab-4e14-b217-f231a3e49a62/joblib-0.16.0-py3-none-any.whl#sha256=a173281ebe28829271702a85be331262be7f3d24857523b953eb0ea4b39ba21c
 jsonschema==3.2.0
 jupyter==1.0.0
 jupyter-client==6.1.7
